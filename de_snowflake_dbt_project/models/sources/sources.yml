@@ -1,0 +1,8 @@
+sources:
+  - name: public
+    database: Learn  
+    schema: public  
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts

@@ -1,0 +1,14 @@
+de_snowflake_dbt_project:
+  outputs:
+    dev:
+      account: KATRERL-CF86003
+      database: LEARN
+      password: Shyam@infoser1
+      role: ACCOUNTADMIN
+      schema: dbt
+      threads: 1
+      type: snowflake
+      user: SHYAMK
+      warehouse: COMPUTE_WH
+  target: dev
+
